@@ -85,7 +85,7 @@ int main() {
 
     writeFile.close();
 
-    cout << "10 nya unika lösenord har lagts till i "
+    cout << AMOUNT << " nya unika lösenord har lagts till i "
          << FILE_NAME << endl;
 
     cout << "Totalt antal lösenord nu: "
